@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: radial-gradient(1200px 700px at 50% 18%, #17384a 0%, #0a1d2b 55%, #05121d 100%);
+  color: #eaf6f2;
+  font-family: Georgia, 'Times New Roman', serif;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 12px;
+}
+#stage { width: min(1280px, 100%, calc((100vh - 24px) * 16 / 9)); }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,214,150,.18);
+  background: #0d2b3d;
+  cursor: crosshair;
+  touch-action: none;
+}
+#fallback { display: none; text-align: center; color: #bcd8d2; }
+</style>
